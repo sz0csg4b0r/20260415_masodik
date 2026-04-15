@@ -1,0 +1,18 @@
+01. Olvassuk be a fájlt, tároljuk el
+és írju ki a tartalmát
+
+02. Írd ki hány szót tartalamazott a fájl
+
+03. Írd ki az első és az utolsó szót a listából
+
+04. Egy külön listába tárold el azokat a szavakat
+amelyekben legalább 2 darab a betű van.
+Írd ki a lista tartalmát
+
+Írd ki a listába elhelyezet szavakat
+1. legalabb2A = []
+2. for
+3. if feltétel ami megvizsgálja egy szóban hány a-betű van
+
+
+
